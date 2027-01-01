@@ -23,20 +23,20 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^4.0.106",
-    "@ai-sdk/openai": "^4.0.121",
-    "@slack/bolt": "^5.1.0",
+    "@ai-sdk/anthropic": "^4.0.125",
+    "@ai-sdk/openai": "^4.0.141",
+    "@slack/bolt": "^5.2.1",
     "@slack/web-api": "^8.4.0",
-    "ai": "^7.0.176",
-    "bullmq": "^6.7.7",
+    "ai": "^7.1.15",
+    "bullmq": "^6.7.16",
     "dotenv": "^18.0.10",
-    "ioredis": "^6.0.0",
+    "ioredis": "^6.2.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
